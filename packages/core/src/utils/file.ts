@@ -1,4 +1,4 @@
-import { Result, ok, err } from '../types/result';
+import { Result, ok, err } from '../types/result.js';
 import { readFile, writeFile, mkdir } from 'node:fs/promises';
 import { dirname } from 'node:path';
 

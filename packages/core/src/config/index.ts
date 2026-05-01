@@ -1,9 +1,9 @@
 import { join } from 'node:path';
 import { existsSync } from 'node:fs';
 import { cwd } from 'node:process';
-import { readJsonFile } from '../utils/file';
-import { getAbsolutePath } from '../utils/path';
-import { Result, ok } from '../types/result';
+import { readJsonFile } from '../utils/file.js';
+import { getAbsolutePath } from '../utils/path.js';
+import { Result, ok } from '../types/result.js';
 
 interface ConfigLoaderOptions {
   configPath?: string;
